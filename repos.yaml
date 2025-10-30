@@ -1,0 +1,35 @@
+repositories:
+  picoruby-esp32:
+    type: git
+    url: https://github.com/picoruby/picoruby-esp32.git
+    version: main
+
+  picoruby:
+    type: git
+    url: https://github.com/picoruby/picoruby.git
+    version: main
+
+  mrubyc:
+    type: git
+    url: https://github.com/mrubyc/mrubyc
+    version: main
+
+  mruby:
+    type: git
+    url: https://github.com/hasumikin/mruby.git
+    version: main
+
+  estalloc:
+    type: git
+    url: https://github.com/picoruby/estalloc
+    version: main
+
+  mruby-compiler2:
+    type: git
+    url: https://github.com/picoruby/mruby-compiler2
+    version: main
+
+  mruby-bin-mrbc2:
+    type: git
+    url: https://github.com/picoruby/mruby-bin-mrbc2
+    version: main
